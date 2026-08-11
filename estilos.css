@@ -1,0 +1,97 @@
+@font-face {
+    font-family: "ArialLocal";
+    src: url("arial.ttf");
+}
+body {
+    background-color: #f2f2f2;
+    color: #222222;
+    font-family: "Montserrat", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-color: #222222;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin: 0;
+}
+nav {
+    background-color: #333333;
+    text-align: center;
+    padding: 15px;
+    margin: 0;
+    width: auto;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    padding: 5px;
+    font-weight: bold;
+}
+section {
+    background-color: white;
+    width: 70%;
+    margin: 30px auto;
+    padding: 30px;
+    text-align: center;
+    border-radius: 5px;
+}
+img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 20px;
+}
+h2 {
+    font-size: 26px;
+    color: #222222;
+    text-align: center;
+    margin: 10px;
+    padding: 5px;
+}
+p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #444444;
+    margin: 10px;
+    padding: 5px;
+    font-family: "ArialLocal";
+}
+header p {
+    color: white;
+    font-size: 16px;
+    text-align: center;
+    margin: 10px;
+    padding: 5px;
+}
+h1 {
+    font-size: 36px;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    margin: 10px;
+}
+footer {
+    background-color: #222222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+footer p {
+    color: white;
+    font-size: 14px;
+    text-align: center;
+    margin: 5px;
+    padding: 5px;
+}
+h3 {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333333;
+    text-align: center;
+    margin: 15px;
+}
